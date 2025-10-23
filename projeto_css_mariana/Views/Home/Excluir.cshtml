@@ -1,0 +1,17 @@
+﻿
+@{
+    ViewData["Title"] = "Excluir";
+}
+
+<h1>Excluir informações de veículos:</h1>
+
+
+<div class="text_center">
+    <form method="post" action="Excluir">
+        <label>Id:</label>
+        <input type="number" name="idregistro"/>
+        <button action="submit">Excluir</button>
+    </form>
+</div>
+
+<p>@ViewData["Message"]</p>

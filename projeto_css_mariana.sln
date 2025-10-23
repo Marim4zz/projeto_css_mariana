@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "projeto_css_mariana", "projeto_css_mariana\projeto_css_mariana.csproj", "{503A8E4E-4B87-478B-B0D6-6ADE70112D5E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{503A8E4E-4B87-478B-B0D6-6ADE70112D5E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{503A8E4E-4B87-478B-B0D6-6ADE70112D5E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{503A8E4E-4B87-478B-B0D6-6ADE70112D5E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{503A8E4E-4B87-478B-B0D6-6ADE70112D5E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1004F040-5C53-4596-B0AB-F0C88BCAFD0C}
+	EndGlobalSection
+EndGlobal
